@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), 'Inter', system-ui, sans-serif;
+  --font-serif: var(--font-serif-display), 'Libre Baskerville', Georgia, serif;
+  --color-nav-active: var(--nav-active);
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-foreground: var(--whatsapp-foreground);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+}
+
+/* Palette mirrors the NITER UCAM dashboard: deep purple nav, navy table headers, cyan save, red alerts. */
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #1f2430;
+  --card: #ffffff;
+  --card-foreground: #1f2430;
+  --popover: #ffffff;
+  --popover-foreground: #1f2430;
+  --primary: #35236f;
+  --primary-foreground: #ffffff;
+  --secondary: #f3f3f6;
+  --secondary-foreground: #1f2430;
+  --muted: #f3f3f6;
+  --muted-foreground: #5d6270;
+  --accent: #ece9f6;
+  --accent-foreground: #35236f;
+  --destructive: #e11d48;
+  --destructive-foreground: #ffffff;
+  --navy: #10284b;
+  --navy-foreground: #ffffff;
+  --nav-active: #1f12e6;
+  --info: #2ab3e6;
+  --info-foreground: #0b2236;
+  --whatsapp: #128c4b;
+  --whatsapp-foreground: #ffffff;
+  --border: #d9dbe1;
+  --input: #c9ccd4;
+  --ring: #35236f;
+  --radius: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
