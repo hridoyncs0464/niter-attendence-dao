@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "NITER Attendance DAO",
+    "slug": "niter-attendance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/niter-attendance-icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "bd.edu.niter.attendance"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E7D9FB",
+        "foregroundImage": "./assets/niter-attendance-icon.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "bd.edu.niter.attendance"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-sharing",
+      "expo-router",
+      "@react-native-community/datetimepicker"
+    ],
+    "scheme": "niterattendance",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "3341e09f-5512-41b7-a1b1-e60562970988"
+      }
+    }
+  }
+}
